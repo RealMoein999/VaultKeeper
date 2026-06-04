@@ -1,0 +1,11 @@
+
+venv/
+storage/
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+dist/
+build/
+*.spec
+.env
